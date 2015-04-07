@@ -14,4 +14,4 @@
 
 - one random sentence under time info
 - Get bg images from a custom local folder (ex : my images)
-- Browse icon font and choose an icon to display for each BM
+- Browse icon font library and choose an icon to display for each BM (fontello api ?)
