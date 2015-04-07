@@ -1,12 +1,12 @@
 # TODO
 
-## dev
+**dev**
 - Get bg image from local folder inside extension
 - Show one bg image per day
 - Show bg image source link
 - Make bookmarks work
 
-## design / css
+**design / css**
 - Fix bookmarks position for every screen size
 - Find a good font
 
