@@ -10,6 +10,10 @@
 - Fix bookmarks position for every screen size
 - Find a good font
 
+**other**
+
+- Make a selection of images, keep the URL and author name
+
 # COULD DO
 
 - one random sentence under time info
