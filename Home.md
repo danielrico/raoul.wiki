@@ -5,6 +5,7 @@
 - Show one bg image per day
 - Show bg image source link
 - Make bookmarks work
+- -Print the right time-
 
 **design / css**
 - Fix bookmarks position for every screen size
