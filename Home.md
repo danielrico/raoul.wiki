@@ -10,6 +10,7 @@
 **design / css**
 - Fix bookmarks position for every screen size
 - Find a good font
+- Show img source info
 
 **other**
 
